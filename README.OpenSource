@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "rapidjson",
+        "License": "MIT;BSD-3-Clause;JSON",
+        "License File": "license.txt;license.txt;license.txt",
+        "Version Number": "781a4e667d84aeedbeb8184b7b62425ea66ec59f",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/github.com/Tencent/rapidjson@781a4e667d84aeedbeb8184b7b62425ea66ec59f",
+        "Description": "第三方软件rapidjson，高效的C++ JSON解析器/生成器"
+    }
+]
